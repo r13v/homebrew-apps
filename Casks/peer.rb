@@ -4,15 +4,15 @@ cask "peer" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/peer"]
   end
 
-  version "0.1.59"
+  version "0.1.60"
 
   on_macos do
     on_arm do
-      sha256 "57615773d37143552024ef314ce0c172e961295f5a728151076e0892733bc853"
+      sha256 "4d3e59c402785fd39e8891c9a080d724ee8e4c25c5330433329a2e893571ce94"
       url "https://github.com/r13v/peer/releases/download/v#{version}/peer_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "373fb818c6429505b9e1a79df527f7425ac06a10a918dd272beadc699c2f83c8"
+      sha256 "81b95f7ffe8dc4e8ea13c59ae8720b3d0b79038be2686ad9acd8aa22af3914c5"
       url "https://github.com/r13v/peer/releases/download/v#{version}/peer_darwin_amd64.tar.gz"
     end
   end
