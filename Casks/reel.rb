@@ -4,16 +4,16 @@ cask "reel" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/reel"]
   end
 
-  version "0.1.7"
+  version "0.1.8"
 
   on_macos do
     depends_on arch: :arm64
-    sha256 "9b58e09ca477ef4e8810950ae7dce04855df123f380d1d8b3e645d2031633349"
+    sha256 "c1d5323414645b3a7dd6265758a125dd9bef003c214c0a4fe1cae30ecdbea834"
     url "https://github.com/r13v/reel/releases/download/v#{version}/reel_darwin_arm64.tar.gz"
   end
 
   name "reel"
-  desc "Record narrated 1080p60 PR walkthrough videos from a YAML scene"
+  desc "Record narrated 1080p60 web app walkthrough videos from a YAML scene"
   homepage "https://github.com/r13v/reel"
 
   livecheck do
