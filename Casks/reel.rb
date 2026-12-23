@@ -4,11 +4,11 @@ cask "reel" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/reel"]
   end
 
-  version "0.1.13"
+  version "0.1.14"
 
   on_macos do
     depends_on arch: :arm64
-    sha256 "a2c0290c84ab36f7197d15935f453597abb2312d549c0ebcf9e91c50911d27d7"
+    sha256 "e965bcb9fdbc3d978eaed4c2fc0eccc5b9be50ef9229a0ea1ea5346dcb8fcbeb"
     url "https://github.com/r13v/reel/releases/download/v#{version}/reel_darwin_arm64.tar.gz"
   end
 
